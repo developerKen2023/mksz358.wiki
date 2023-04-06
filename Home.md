@@ -14,6 +14,7 @@ Hi guys! This is my first project about spring cloud Alibaba!
 1. **mysql**
 1. **sentinel**
 1. **sleuth and zipkin**
+1. **redis** manage JWT token and limit request ate for gateway
 
 
 
